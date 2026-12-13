@@ -1,0 +1,16 @@
+TDS GA6 "The chart without a CSV" — extraction notes
+
+Assignment: TEST-1234
+Method: opened the interactive chart in headless Google Chrome, read the chart
+object model (Plotly / ECharts / Highcharts / Chart.js data), then mapped each
+chart label to its date code and rounded revenue to whole dollars.
+Reading: series: Revenue, asc (dry run, fake chart)
+
+Source chart: http://127.0.0.1:62098/
+
+Repeat it:
+  1. npm run ga6-login     (sign in to GA6 once)
+  2. npm run ga6-selftest  (check the pipeline)
+  3. npm run ga6           (poll every 30 s; solve the chart when it opens)
+
+The values were read from the chart data itself, not estimated from pixels.
